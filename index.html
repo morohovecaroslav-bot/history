@@ -1,0 +1,1925 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Культура Османської імперії</title>
+
+  <style>
+    :root {
+      --bg: #111827;
+      --bg2: #1f2937;
+      --card: rgba(255,255,255,.08);
+      --card2: rgba(255,255,255,.14);
+      --text: #fff7e6;
+      --muted: #d8c8a8;
+      --gold: #f5c76b;
+      --blue: #67e8f9;
+      --green: #86efac;
+      --red: #fb7185;
+      --purple: #c084fc;
+      --border: rgba(255,255,255,.17);
+      --shadow: 0 18px 50px rgba(0,0,0,.35);
+      --radius: 24px;
+    }
+
+    body.light {
+      --bg: #f5efe4;
+      --bg2: #fff8ea;
+      --card: rgba(255,255,255,.72);
+      --card2: rgba(255,255,255,.95);
+      --text: #172033;
+      --muted: #4b5563;
+      --gold: #9a6216;
+      --blue: #087f8c;
+      --green: #047857;
+      --red: #be123c;
+      --purple: #7e22ce;
+      --border: rgba(20,30,45,.15);
+      --shadow: 0 18px 40px rgba(20,30,45,.13);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 5%, rgba(245,199,107,.20), transparent 30%),
+        radial-gradient(circle at 85% 10%, rgba(103,232,249,.13), transparent 28%),
+        linear-gradient(135deg, var(--bg), var(--bg2));
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    p {
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo {
+      font-weight: 950;
+      color: var(--gold);
+      padding: 10px 14px;
+      border: 1px solid color-mix(in srgb, var(--gold) 40%, transparent);
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--gold) 12%, transparent);
+      white-space: nowrap;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    nav a {
+      padding: 9px 10px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 800;
+      border: 1px solid transparent;
+    }
+
+    nav a:hover {
+      border-color: color-mix(in srgb, var(--gold) 45%, transparent);
+      background: color-mix(in srgb, var(--gold) 14%, transparent);
+    }
+
+    main {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 28px 18px 70px;
+    }
+
+    section {
+      padding: 58px 0 10px;
+    }
+
+    .hero {
+      min-height: 78vh;
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .panel {
+      background: linear-gradient(145deg, var(--card2), var(--card));
+      border: 1px solid var(--border);
+      border-radius: 34px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero-text {
+      padding: 38px;
+    }
+
+    .authors {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--blue) 14%, transparent);
+      border: 1px solid color-mix(in srgb, var(--blue) 38%, transparent);
+      color: var(--blue);
+      font-weight: 950;
+      letter-spacing: .3px;
+    }
+
+    .kicker {
+      text-transform: uppercase;
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 950;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 20px;
+      font-size: clamp(42px, 6vw, 74px);
+      line-height: .98;
+      letter-spacing: -2px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: clamp(31px, 4vw, 48px);
+      line-height: 1.05;
+      letter-spacing: -1px;
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      color: var(--gold);
+      font-size: 22px;
+    }
+
+    .subtitle {
+      max-width: 930px;
+      margin: 0 0 22px;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 22px;
+    }
+
+    .btn,
+    button.btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 17px;
+      border-radius: 999px;
+      border: none;
+      background: var(--gold);
+      color: var(--bg);
+      font-weight: 900;
+      cursor: pointer;
+      box-shadow: 0 12px 30px color-mix(in srgb, var(--gold) 20%, transparent);
+    }
+
+    .btn.secondary {
+      background: var(--card2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      box-shadow: none;
+    }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .grid-2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .grid-4 {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .card {
+      padding: 22px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--card);
+      box-shadow: 0 13px 34px rgba(0,0,0,.14);
+    }
+
+    .tag {
+      display: inline-block;
+      margin: 5px 5px 0 0;
+      padding: 7px 10px;
+      border-radius: 999px;
+      color: var(--blue);
+      background: color-mix(in srgb, var(--blue) 12%, transparent);
+      border: 1px solid color-mix(in srgb, var(--blue) 32%, transparent);
+      font-weight: 850;
+      font-size: 13px;
+    }
+
+    .hero-visual {
+      padding: 28px;
+      min-height: 520px;
+      display: grid;
+      align-content: center;
+      gap: 18px;
+      position: relative;
+    }
+
+    .big-symbol {
+      width: 210px;
+      height: 210px;
+      margin: 0 auto 8px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 82px;
+      font-weight: 950;
+      color: var(--gold);
+      border: 3px solid color-mix(in srgb, var(--gold) 55%, transparent);
+      background:
+        radial-gradient(circle, color-mix(in srgb, var(--gold) 18%, transparent), transparent 62%),
+        repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--gold) 20%, transparent) 0 12deg, transparent 12deg 24deg);
+    }
+
+    .mini-map {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .mini-map div {
+      padding: 15px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      font-weight: 900;
+    }
+
+    .date-tools {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      margin: 20px 0;
+    }
+
+    input {
+      width: 100%;
+      padding: 15px;
+      border-radius: 17px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      outline: none;
+      font-size: 15px;
+    }
+
+    .periods {
+      display: grid;
+      gap: 14px;
+    }
+
+    details.period {
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 13px 35px rgba(0,0,0,.12);
+    }
+
+    details.period > summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 20px 22px;
+      font-size: 22px;
+      font-weight: 950;
+      color: var(--gold);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+    }
+
+    details.period > summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.period > summary::after {
+      content: "+";
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: color-mix(in srgb, var(--gold) 18%, transparent);
+      border: 1px solid color-mix(in srgb, var(--gold) 38%, transparent);
+    }
+
+    details.period[open] > summary::after {
+      content: "–";
+    }
+
+    .period-body {
+      padding: 0 20px 20px;
+      display: grid;
+      gap: 10px;
+    }
+
+    details.event {
+      background: color-mix(in srgb, var(--bg) 22%, transparent);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+
+    details.event > summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 15px 16px;
+      font-weight: 900;
+    }
+
+    details.event > summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .event-content {
+      padding: 0 16px 16px;
+    }
+
+    .year {
+      color: var(--gold);
+      font-weight: 950;
+      margin-right: 8px;
+    }
+
+    .scheme-box {
+      padding: 24px;
+      border-radius: 28px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      box-shadow: 0 13px 34px rgba(0,0,0,.14);
+      min-height: 260px;
+    }
+
+    .flow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .flow-step {
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: color-mix(in srgb, var(--gold) 14%, transparent);
+      border: 1px solid color-mix(in srgb, var(--gold) 34%, transparent);
+      font-weight: 900;
+      flex: 1;
+      min-width: 140px;
+      text-align: center;
+    }
+
+    .arrow {
+      color: var(--gold);
+      font-weight: 950;
+      font-size: 24px;
+    }
+
+    .pyramid {
+      display: grid;
+      gap: 8px;
+      justify-items: center;
+    }
+
+    .pyramid div {
+      padding: 12px;
+      border-radius: 16px;
+      text-align: center;
+      font-weight: 900;
+      border: 1px solid var(--border);
+      background: var(--card2);
+    }
+
+    .p1 { width: 42%; color: var(--gold); }
+    .p2 { width: 58%; color: var(--blue); }
+    .p3 { width: 74%; color: var(--green); }
+    .p4 { width: 90%; color: var(--purple); }
+
+    .matrix {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .matrix div {
+      padding: 14px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: var(--card2);
+    }
+
+    .network {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      align-items: center;
+    }
+
+    .node {
+      min-height: 82px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 12px;
+      border: 1px solid var(--border);
+      background: var(--card2);
+      font-weight: 900;
+    }
+
+    .node.center {
+      grid-column: 2;
+      color: var(--gold);
+      transform: scale(1.12);
+      border-color: color-mix(in srgb, var(--gold) 45%, transparent);
+    }
+
+    .cause {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+    }
+
+    .cause div {
+      padding: 14px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: var(--card2);
+      font-weight: 850;
+    }
+
+    .gallery-card {
+      overflow: hidden;
+      padding: 0;
+    }
+
+    .gallery-visual {
+      height: 165px;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+      background:
+        radial-gradient(circle at 30% 20%, color-mix(in srgb, var(--gold) 24%, transparent), transparent 28%),
+        linear-gradient(135deg, color-mix(in srgb, var(--blue) 18%, transparent), color-mix(in srgb, var(--gold) 14%, transparent));
+    }
+
+    .gallery-visual::before {
+      content: "";
+      position: absolute;
+      inset: 24px 30px;
+      border-radius: 22px 22px 8px 8px;
+      border: 3px solid color-mix(in srgb, var(--gold) 65%, transparent);
+      border-bottom-width: 8px;
+      background:
+        linear-gradient(to top, color-mix(in srgb, var(--gold) 18%, transparent), transparent),
+        repeating-linear-gradient(90deg, transparent 0 22px, color-mix(in srgb, var(--text) 12%, transparent) 22px 25px);
+    }
+
+    .gallery-visual::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 20px;
+      width: 86px;
+      height: 86px;
+      transform: translateX(-50%);
+      border-radius: 50% 50% 10px 10px;
+      border: 3px solid color-mix(in srgb, var(--gold) 65%, transparent);
+      background: color-mix(in srgb, var(--bg) 18%, transparent);
+    }
+
+    .gallery-content {
+      padding: 20px;
+    }
+
+    .gallery-content h3 {
+      margin-bottom: 7px;
+    }
+
+    .gallery-content p {
+      margin-bottom: 12px;
+    }
+
+    .war-box {
+      padding: 26px;
+      border-radius: 30px;
+      border: 1px solid color-mix(in srgb, var(--red) 32%, transparent);
+      background: linear-gradient(145deg, color-mix(in srgb, var(--red) 9%, transparent), var(--card));
+      box-shadow: var(--shadow);
+    }
+
+    .game {
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      gap: 18px;
+    }
+
+    .scenario-list {
+      display: grid;
+      gap: 10px;
+      max-height: 780px;
+      overflow: auto;
+      padding-right: 5px;
+    }
+
+    .scenario-btn {
+      text-align: left;
+      padding: 16px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      cursor: pointer;
+      font-weight: 800;
+    }
+
+    .scenario-btn:hover,
+    .scenario-btn.active {
+      border-color: color-mix(in srgb, var(--gold) 60%, transparent);
+      background: color-mix(in srgb, var(--gold) 13%, transparent);
+    }
+
+    .game-panel {
+      padding: 24px;
+      border-radius: 30px;
+      border: 1px solid var(--border);
+      background: linear-gradient(145deg, var(--card2), var(--card));
+      box-shadow: var(--shadow);
+      min-height: 560px;
+    }
+
+    .progress {
+      margin: 12px 0 18px;
+      height: 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.10);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold), var(--blue));
+      transition: .3s;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 18px 0;
+    }
+
+    .stat {
+      padding: 13px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      font-weight: 900;
+    }
+
+    .choice {
+      width: 100%;
+      text-align: left;
+      margin-bottom: 10px;
+      padding: 15px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-weight: 850;
+      cursor: pointer;
+    }
+
+    .choice:hover {
+      border-color: color-mix(in srgb, var(--gold) 55%, transparent);
+      background: color-mix(in srgb, var(--gold) 12%, transparent);
+    }
+
+    .feedback {
+      padding: 18px;
+      border-radius: 20px;
+      border: 1px solid color-mix(in srgb, var(--blue) 35%, transparent);
+      background: color-mix(in srgb, var(--blue) 10%, transparent);
+      margin: 14px 0;
+    }
+
+    .final-section {
+      padding: 35px;
+      border-radius: 34px;
+      border: 1px solid color-mix(in srgb, var(--gold) 35%, transparent);
+      background: linear-gradient(145deg, var(--card2), var(--card));
+      box-shadow: var(--shadow);
+    }
+
+    footer {
+      padding: 28px 18px;
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: rgba(0,0,0,.12);
+    }
+
+    @media (max-width: 980px) {
+      .hero,
+      .grid-2,
+      .grid-3,
+      .grid-4,
+      .game,
+      .stats,
+      .matrix,
+      .cause {
+        grid-template-columns: 1fr;
+      }
+
+      .header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav {
+        justify-content: flex-start;
+      }
+
+      .date-tools {
+        grid-template-columns: 1fr;
+      }
+
+      .network {
+        grid-template-columns: 1fr;
+      }
+
+      .node.center {
+        grid-column: auto;
+        transform: none;
+      }
+
+      .hero-visual {
+        min-height: auto;
+      }
+
+      .p1,
+      .p2,
+      .p3,
+      .p4 {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="#">Османська культура</a>
+      <nav>
+        <a href="#about">Огляд</a>
+        <a href="#dates">Дати</a>
+        <a href="#visuals">Схеми</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#society">Суспільство</a>
+        <a href="#wars">Війни</a>
+        <a href="#game">Гра</a>
+        <a href="#final">Висновок</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text panel">
+        <div class="authors">Мороховець Ярослав і Олексій Бойчук ІТН-2</div>
+        <div class="kicker">Навчальний проєкт</div>
+        <h1>Культура Османської імперії XVIII–XX століть</h1>
+
+        <p>
+          Османська імперія була великим культурним простором, де співіснували різні народи,
+          релігії, мови, міста, традиції, ремесла, школи, газети, музика, театр і архітектура.
+        </p>
+
+        <p>
+          У XVIII–XX століттях культура імперії швидко змінювалася. Старі традиції не зникали,
+          але поруч із ними з’являлися нові школи, друкарні, театри, вокзали, європейська мода,
+          конституційні ідеї, жіночі журнали, військові академії та музеї.
+        </p>
+
+        <div class="btn-row">
+          <a class="btn" href="#dates">Відкрити хронологію</a>
+          <a class="btn secondary" href="#gallery">Перейти до галереї</a>
+          <a class="btn secondary" href="#game">Історична гра</a>
+          <button class="btn secondary" onclick="toggleTheme()">Змінити тему</button>
+        </div>
+      </div>
+
+      <div class="hero-visual panel">
+        <div class="big-symbol">☾</div>
+        <h3>Культура між традицією і модернізацією</h3>
+        <p>
+          У центрі проєкту — освіта, архітектура, міське життя, преса, реформи,
+          війни та суспільні зміни, які впливали на життя людей у різних частинах імперії.
+        </p>
+
+        <div class="mini-map">
+          <div>Традиція</div>
+          <div>Реформи</div>
+          <div>Архітектура</div>
+          <div>Міське життя</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Короткий огляд</h2>
+      <p class="subtitle">
+        Османська культура XVIII–XX століть — це історія переходу від традиційної імперської
+        системи до модерного суспільства. Вона розвивалася під впливом реформ, торгівлі,
+        міського життя, освіти, преси, європейських контактів і воєн.
+      </p>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Традиція</h3>
+          <p>
+            Основою культури залишалися ісламські інституції, мечеті, медресе, каліграфія,
+            ремесла, благодійні фонди, базари, релігійні свята й палацовий етикет.
+          </p>
+          <span class="tag">мечеті</span>
+          <span class="tag">ремесла</span>
+          <span class="tag">каліграфія</span>
+        </article>
+
+        <article class="card">
+          <h3>Модернізація</h3>
+          <p>
+            У XIX столітті з’являються нові школи, міністерства, газети, телеграф, залізниці,
+            військові академії, медичні училища й університетські проєкти.
+          </p>
+          <span class="tag">Танзимат</span>
+          <span class="tag">освіта</span>
+          <span class="tag">преса</span>
+        </article>
+
+        <article class="card">
+          <h3>Багатокультурність</h3>
+          <p>
+            В імперії жили мусульмани, християни, юдеї, турки, араби, греки, вірмени,
+            слов’яни, курди та інші народи. Це створювало багатий, але складний культурний простір.
+          </p>
+          <span class="tag">народи</span>
+          <span class="tag">мови</span>
+          <span class="tag">релігії</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="dates">
+      <h2>Хронологія подій</h2>
+      <p class="subtitle">
+        Події зібрані по періодах. Можна відкрити потрібний період або скористатися пошуком.
+      </p>
+
+      <div class="date-tools">
+        <input id="dateSearch" placeholder="Пошук: Танзимат, війна, школа, преса, 1908..." />
+        <button class="btn secondary" onclick="resetDateSearch()">Очистити</button>
+      </div>
+
+      <div class="periods" id="periods"></div>
+    </section>
+
+    <section id="visuals">
+      <h2>Візуальні схеми</h2>
+      <p class="subtitle">
+        Схеми допомагають коротко показати, як були пов’язані реформи, суспільство,
+        освіта, преса, міста та війни.
+      </p>
+
+      <div class="grid grid-2">
+        <article class="scheme-box">
+          <h3>Ланцюг культурних змін</h3>
+          <div class="flow">
+            <div class="flow-step">Традиція</div>
+            <div class="arrow">→</div>
+            <div class="flow-step">Реформи</div>
+            <div class="arrow">→</div>
+            <div class="flow-step">Освіта</div>
+            <div class="arrow">→</div>
+            <div class="flow-step">Преса</div>
+            <div class="arrow">→</div>
+            <div class="flow-step">Нова ідентичність</div>
+          </div>
+        </article>
+
+        <article class="scheme-box">
+          <h3>Піраміда суспільства</h3>
+          <div class="pyramid">
+            <div class="p1">Султан і двір</div>
+            <div class="p2">Чиновники, офіцери, улеми</div>
+            <div class="p3">Купці, ремісники, вчителі, журналісти</div>
+            <div class="p4">Міські громади, селяни, переселенці</div>
+          </div>
+        </article>
+
+        <article class="scheme-box">
+          <h3>Матриця впливу реформ</h3>
+          <div class="matrix">
+            <div><b>Освіта</b><br>Нові школи, підручники, університетські проєкти.</div>
+            <div><b>Держава</b><br>Міністерства, переписи, закони, нова адміністрація.</div>
+            <div><b>Міста</b><br>Газети, театри, кав’ярні, вокзали, готелі.</div>
+            <div><b>Культура</b><br>Романи, журнали, музеї, нові професії.</div>
+          </div>
+        </article>
+
+        <article class="scheme-box">
+          <h3>Мережа культурних контактів</h3>
+          <div class="network">
+            <div class="node">Балкани</div>
+            <div class="node">Європа</div>
+            <div class="node">Близький Схід</div>
+            <div class="node">Порти</div>
+            <div class="node center">Стамбул</div>
+            <div class="node">Купці</div>
+            <div class="node">Преса</div>
+            <div class="node">Школи</div>
+            <div class="node">Армія</div>
+          </div>
+        </article>
+
+        <article class="scheme-box">
+          <h3>Причина — процес — наслідок</h3>
+          <div class="cause">
+            <div><b>Причини</b><br>Поразки у війнах, тиск Європи, потреба в новій армії.</div>
+            <div><b>Процес</b><br>Реформи Танзимату, школи, преса, залізниці, закони.</div>
+            <div><b>Наслідки</b><br>Нова еліта, політичні ідеї, конфлікти і модернізація.</div>
+          </div>
+        </article>
+
+        <article class="scheme-box">
+          <h3>Міні-хронологія</h3>
+          <div class="flow">
+            <div class="flow-step">1727<br>друкарня</div>
+            <div class="arrow">→</div>
+            <div class="flow-step">1839<br>Танзимат</div>
+            <div class="arrow">→</div>
+            <div class="flow-step">1876<br>конституція</div>
+            <div class="arrow">→</div>
+            <div class="flow-step">1908<br>революція</div>
+            <div class="arrow">→</div>
+            <div class="flow-step">1923<br>республіка</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Архітектурна галерея</h2>
+      <p class="subtitle">
+        Архітектура Османської імперії відображала релігію, владу, торгівлю, освіту,
+        повсякденне життя і поступову модернізацію міст.
+      </p>
+
+      <div class="grid grid-4">
+        <article class="card gallery-card">
+          <div class="gallery-visual"></div>
+          <div class="gallery-content">
+            <h3>Мечеті</h3>
+            <p>
+              Мечеть була не лише місцем молитви. Вона часто ставала центром району,
+              поруч із яким могли діяти школа, фонтан, бібліотека, благодійна кухня або ринок.
+            </p>
+            <span class="tag">релігія</span>
+            <span class="tag">місто</span>
+          </div>
+        </article>
+
+        <article class="card gallery-card">
+          <div class="gallery-visual"></div>
+          <div class="gallery-content">
+            <h3>Медресе</h3>
+            <p>
+              Медресе були осередками освіти. У них вивчали релігійні науки, право,
+              мови, логіку, а пізніше поруч із ними розвивалися світські навчальні заклади.
+            </p>
+            <span class="tag">освіта</span>
+            <span class="tag">знання</span>
+          </div>
+        </article>
+
+        <article class="card gallery-card">
+          <div class="gallery-visual"></div>
+          <div class="gallery-content">
+            <h3>Палаци</h3>
+            <p>
+              Палаци демонстрували владу султана та смак епохи. У XIX столітті в них
+              помітно посилився європейський вплив: великі зали, парадні сходи, новий декор.
+            </p>
+            <span class="tag">влада</span>
+            <span class="tag">двір</span>
+          </div>
+        </article>
+
+        <article class="card gallery-card">
+          <div class="gallery-visual"></div>
+          <div class="gallery-content">
+            <h3>Базари</h3>
+            <p>
+              Базар був економічним і культурним центром. Тут зустрічалися купці,
+              ремісники, мандрівники, місцеві жителі, різні мови, звичаї та товари.
+            </p>
+            <span class="tag">торгівля</span>
+            <span class="tag">ремесла</span>
+          </div>
+        </article>
+
+        <article class="card gallery-card">
+          <div class="gallery-visual"></div>
+          <div class="gallery-content">
+            <h3>Хамами</h3>
+            <p>
+              Громадські лазні були частиною міської культури. Вони пов’язувалися
+              з гігієною, спілкуванням, традиціями й щоденним життям кварталу.
+            </p>
+            <span class="tag">побут</span>
+            <span class="tag">традиція</span>
+          </div>
+        </article>
+
+        <article class="card gallery-card">
+          <div class="gallery-visual"></div>
+          <div class="gallery-content">
+            <h3>Фонтани</h3>
+            <p>
+              Фонтани були важливою частиною міського простору. Вони мали практичне
+              значення, але також прикрашали вулиці та показували благодійність меценатів.
+            </p>
+            <span class="tag">вода</span>
+            <span class="tag">благодійність</span>
+          </div>
+        </article>
+
+        <article class="card gallery-card">
+          <div class="gallery-visual"></div>
+          <div class="gallery-content">
+            <h3>Вокзали</h3>
+            <p>
+              Вокзали XIX століття символізували новий ритм життя. Залізниця зв’язувала
+              міста, прискорювала торгівлю, міграцію, поширення новин і реформ.
+            </p>
+            <span class="tag">залізниця</span>
+            <span class="tag">модернізація</span>
+          </div>
+        </article>
+
+        <article class="card gallery-card">
+          <div class="gallery-visual"></div>
+          <div class="gallery-content">
+            <h3>Театри й готелі</h3>
+            <p>
+              У великих містах театри, готелі та кав’ярні стали місцями нової міської культури,
+              де обговорювали політику, літературу, моду і суспільні зміни.
+            </p>
+            <span class="tag">місто</span>
+            <span class="tag">модерн</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="society">
+      <h2>Суспільство Османської імперії</h2>
+      <p class="subtitle">
+        Османське суспільство було складним і різноманітним. Культуру створювали не тільки
+        султани, а й міські громади, ремісники, вчителі, чиновники, жінки, журналісти,
+        купці, релігійні діячі, студенти, військові, лікарі й переселенці.
+      </p>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Міські жителі</h3>
+          <p>
+            Міста були центрами культури. У кав’ярнях обговорювали новини, на базарах
+            змішувалися товари й мови, у театрах говорили про мораль і суспільство.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Ремісники і купці</h3>
+          <p>
+            Ремісники створювали тканини, кераміку, металеві вироби й предмети побуту.
+            Купці пов’язували імперію з Європою, Балканами й Близьким Сходом.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Чиновники</h3>
+          <p>
+            У добу реформ чиновники стали носіями модерної адміністрації. Через них реформи
+            доходили до провінцій, шкіл, судів і податків.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Жінки</h3>
+          <p>
+            У XIX–XX століттях з’являлися школи для дівчат, жіночі журнали,
+            вчительки й благодійні організації.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Студенти й молодь</h3>
+          <p>
+            Студенти читали газети, вивчали мови, цікавилися конституцією,
+            наукою і політичними ідеями.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Біженці й переселенці</h3>
+          <p>
+            Війни спричинили переселення. Люди приносили нові звичаї, кухню,
+            музику, пам’ять про втрати й травми.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="wars">
+      <h2>Вплив війн на культуру</h2>
+      <p class="subtitle">
+        Війни не лише змінювали кордони. Вони впливали на пам’ять, мистецтво, літературу,
+        освіту, міста, міграції, пресу, родини та ідентичність людей.
+      </p>
+
+      <div class="war-box">
+        <div class="grid grid-2">
+          <article class="card">
+            <h3>Пам’ять</h3>
+            <p>
+              Поразки й перемоги ставали частиною колективної пам’яті. Вони створювали
+              образи героїзму, втрати, болю і боротьби.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Міграції</h3>
+            <p>
+              Переселенці змінювали склад міст, приносили нові традиції, музику,
+              діалекти й травматичні спогади.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Преса</h3>
+            <p>
+              Газети повідомляли про фронти, поразки, дипломатію, героїв і втрати.
+              Преса формувала громадську думку.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Освіта</h3>
+            <p>
+              Поразки показували потребу в інженерах, лікарях, офіцерах,
+              перекладачах і адміністраторах.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="game">
+      <h2>Історична гра</h2>
+      <p class="subtitle">
+        Обери сценарій. У кожному сценарії є 8 рішень. Після кожного рішення з’являється
+        наслідок, а в кінці — підсумок.
+      </p>
+
+      <div class="game">
+        <aside class="scenario-list" id="scenarioList"></aside>
+
+        <div class="game-panel">
+          <h3 id="gameTitle">Обери сценарій зліва</h3>
+          <p id="gameText">Тут з’явиться ситуація, питання та варіанти вибору.</p>
+
+          <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+
+          <div class="stats">
+            <div class="stat">Культура: <span id="cultureScore">0</span></div>
+            <div class="stat">Держава: <span id="stateScore">0</span></div>
+            <div class="stat">Суспільство: <span id="societyScore">0</span></div>
+          </div>
+
+          <div id="choices"></div>
+
+          <div class="btn-row">
+            <button class="btn secondary" onclick="restartScenario()">Почати сценарій заново</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="final">
+      <h2>Висновок</h2>
+
+      <div class="final-section">
+        <h3>Значення османської культурної спадщини</h3>
+
+        <p>
+          Культура Османської імперії XVIII–XX століть показує, що імперія була не просто
+          політичною державою, а величезним простором взаємодії різних народів, релігій,
+          мов і традицій. У ній існували палаци й бідні квартали, мечеті й церкви,
+          базари й європейські магазини, кав’ярні й театри, медресе й нові світські школи.
+        </p>
+
+        <p>
+          Головною особливістю цього періоду було поєднання старого і нового. Люди продовжували
+          жити в межах звичних громад, але поруч з’являлися нові явища: газети, друкарні,
+          політичні клуби, жіночі журнали, вокзали, телеграф, медичні школи, університети
+          й конституційні ідеї.
+        </p>
+
+        <p>
+          Війни мали дуже сильний вплив на культуру. Вони руйнували міста, спричиняли голод,
+          біженство, втрати й страх. Але водночас війни прискорювали модернізацію, бо держава
+          потребувала нової армії, нової медицини, нових доріг, телеграфу, залізниць і шкіл.
+        </p>
+
+        <p>
+          Кінець Османської імперії не означав зникнення її спадщини. Османський вплив залишився
+          в архітектурі, кухні, музиці, міській пам’яті, правових традиціях, адміністрації
+          та культурі багатьох народів Балкан, Близького Сходу й Туреччини.
+        </p>
+
+        <div class="grid grid-3" style="margin-top: 20px;">
+          <article class="card">
+            <h3>Культура</h3>
+            <p>Османська культура була багатонаціональною, багатомовною і багаторелігійною.</p>
+          </article>
+
+          <article class="card">
+            <h3>Реформи</h3>
+            <p>Освіта, преса й адміністративні зміни створили нове суспільство та нову політичну мову.</p>
+          </article>
+
+          <article class="card">
+            <h3>Пам’ять</h3>
+            <p>Війни не тільки руйнували імперію, а й глибоко змінювали культуру та історичну пам’ять.</p>
+          </article>
+        </div>
+
+        <div class="btn-row">
+          <a class="btn" href="#">Повернутися на початок</a>
+          <a class="btn secondary" href="#game">Пройти гру</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Мороховець Ярослав і Олексій Бойчук ІТН-2 — навчальний сайт про культуру Османської імперії.
+  </footer>
+
+  <script>
+    const PERIODS = [
+      {
+        title: "XVIII століття: традиція, палацова культура і перші зміни",
+        events: [
+          ["1703", "Едірнська подія", "Повстання і зміна влади показали, що в імперії важливу роль відігравали не тільки султан і двір, а й військо, релігійні авторитети та міські групи."],
+          ["1718", "Початок Доби тюльпанів", "Період палацової розкоші, садів, свят, архітектурних експериментів і посиленого інтересу до Європи."],
+          ["1727", "Друкарня Ібрагіма Мютеферріки", "Дозвіл на друкарню став важливим кроком у поширенні книжок, карт, історичних і географічних праць."],
+          ["1730", "Повстання Патрони Халіля", "Кінець Доби тюльпанів показав напругу між новими смаками еліти і невдоволенням міських низів."],
+          ["1773", "Морська інженерна школа", "Поява технічної освіти була відповіддю на військові поразки та потребу в математиці, навігації й інженерії."]
+        ]
+      },
+      {
+        title: "Кінець XVIII — початок XIX століття: реформи Селіма III і Махмуда II",
+        events: [
+          ["1789", "Селім III стає султаном", "Султан намагався реформувати військо та державу, розуміючи, що імперія відстає від європейських армій."],
+          ["1793", "Нізам-и Джедід", "Спроба створення нової армії потребувала нової дисципліни, освіти й технічних навичок."],
+          ["1808", "Махмуд II приходить до влади", "Його правління підготувало ґрунт для Танзимату та посилення центральної влади."],
+          ["1826", "Ліквідація яничарського корпусу", "Це відкрило шлях для нової армії, але означало кінець старої військово-міської культури яничарів."],
+          ["1829", "Реформи одягу і феска", "Одяг чиновників і військових став символом нової державної дисципліни."]
+        ]
+      },
+      {
+        title: "1830–1850-ті: Танзимат, преса і нова держава",
+        events: [
+          ["1831", "Офіційна газета Takvim-i Vekayi", "Держава почала регулярно поширювати новини, укази й пояснення реформ."],
+          ["1839", "Гюльханейський хатт-і-шериф", "Початок Танзимату. Документ проголошував безпеку життя, честі й майна."],
+          ["1846", "Перші музейні колекції", "Старожитності почали сприймати як історичну спадщину."],
+          ["1856", "Хатт-і хумаюн", "Документ проголошував рівність підданих незалежно від релігії."],
+          ["1857", "Міністерство освіти", "Освіта стала окремою сферою державного управління."]
+        ]
+      },
+      {
+        title: "1860–1870-ті: приватна преса, школи, конституція",
+        events: [
+          ["1860", "Газета Tercüman-ı Ahvâl", "Приватна преса стала місцем обговорення політики, освіти, моралі й суспільства."],
+          ["1868", "Галатасарайський ліцей", "Символ модерної освіти, іноземних мов і підготовки нових чиновників."],
+          ["1869", "Загальний освітній регламент", "Спроба впорядкувати систему шкіл."],
+          ["1876", "Перша конституція", "Конституція стала символом політичної модернізації."],
+          ["1877", "Перший парламент", "Представники різних регіонів і громад отримали можливість обговорювати проблеми імперії."]
+        ]
+      },
+      {
+        title: "1877–1900: війни, міграції, модерні інституції",
+        events: [
+          ["1877–1878", "Російсько-османська війна", "Поразка спричинила великі міграції мусульман із Балкан і посилила кризу імперської ідентичності."],
+          ["1883", "Східний експрес", "Залізниця символізувала новий ритм часу і зв’язок Стамбула з Європою."],
+          ["1883", "Школа образотворчих мистецтв", "Мистецька освіта сприяла появі нової візуальної культури."],
+          ["1888", "Вокзал Сіркеджі", "Вокзал став символом модерного Стамбула."],
+          ["1895", "Pera Palace Hotel", "Готель став символом космополітичного міського життя."]
+        ]
+      },
+      {
+        title: "1900–1909: залізниці, університет, Молодотурецька революція",
+        events: [
+          ["1900", "Хіджазька залізниця", "Залізниця поєднувала релігійні, політичні та технічні цілі."],
+          ["1900", "Відновлення Дарюльфюнуну", "Університетський проєкт був важливим для розвитку науки, права і медицини."],
+          ["1903", "Багдадська залізниця", "Проєкт мав стратегічне значення і змінював торгівлю та провінції."],
+          ["1908", "Молодотурецька революція", "Відновлення конституції спричинило вибух газет, політичних клубів і дискусій."],
+          ["1909", "Події 31 березня", "Криза показала боротьбу між різними баченнями майбутнього."]
+        ]
+      },
+      {
+        title: "1911–1918: війни і культурна травма",
+        events: [
+          ["1911–1912", "Італо-турецька війна", "Війна посилила роль преси, офіцерів і патріотичних настроїв."],
+          ["1912–1913", "Балканські війни", "Втрата Балкан стала величезною травмою для суспільства."],
+          ["1913", "Журнал Kadınlar Dünyası", "Жіночий журнал обговорював освіту, працю, родину і права жінок."],
+          ["1914", "Вступ у Першу світову війну", "Мобілізація, цензура, пропаганда і нестача ресурсів торкнулися майже кожної родини."],
+          ["1918", "Мудроське перемир’я", "Поразка фактично завершила імперську силу."]
+        ]
+      },
+      {
+        title: "1920–1924: кінець імперії і нова доба",
+        events: [
+          ["1920", "Окупація Стамбула і Севрський договір", "Столиця пережила приниження, контроль і політичний розлам."],
+          ["1922", "Скасування султанату", "Формальний кінець османської монархії."],
+          ["1923", "Проголошення Турецької Республіки", "Почалася нова державна епоха."],
+          ["1924", "Скасування халіфату", "Остаточний розрив із ключовою релігійно-політичною інституцією імперії."]
+        ]
+      }
+    ];
+
+    function ch(text, culture, state, society, feedback) {
+      return { text, culture, state, society, feedback };
+    }
+
+    function st(q, choices) {
+      return { q, choices };
+    }
+
+    const SCENARIOS = [
+      {
+        title: "1. Чиновник Танзимату",
+        role: "Ти працюєш у державній адміністрації й проводиш реформи в провінції.",
+        steps: [
+          st("У місті сперечаються, яку школу відкривати.", [
+            ch("Відкрити школу з мовами, правом і географією", 3, 2, 2, "Школа стала місцем, куди приходили діти різних громад."),
+            ch("Залишити тільки старе навчання", 1, 0, 1, "Люди заспокоїлися, але місто втратило шанс підготувати нових фахівців."),
+            ch("Відкласти питання", -1, -1, -1, "Усі розійшлися незадоволені.")
+          ]),
+          st("Між громадами виник конфлікт через податки.", [
+            ch("Застосувати однаковий закон для всіх", 1, 3, 3, "Люди побачили, що правила можуть бути спільними."),
+            ch("Підтримати впливову громаду", 0, 1, -2, "Сильні задоволені, слабші ображені."),
+            ch("Не втручатися", -1, -1, -2, "Конфлікт став ще гучнішим.")
+          ]),
+          st("Новий закон ніхто не розуміє.", [
+            ch("Надрукувати пояснення в газеті", 2, 2, 2, "Після публікації обговорення стало спокійнішим."),
+            ch("Пояснити тільки чиновникам", 0, 1, 0, "Адміністрація зрозуміла закон, але люди ні."),
+            ch("Заборонити обговорення", -2, 0, -2, "Чутки стали ще сильнішими.")
+          ]),
+          st("Треба провести перепис населення.", [
+            ch("Пояснити людям мету перепису", 1, 3, 2, "Відкритість знизила страх."),
+            ch("Провести перепис силою", -1, 2, -3, "Цифри зібрали, але довіра впала."),
+            ch("Скасувати перепис", 0, -2, 0, "Держава знову діє наосліп.")
+          ]),
+          st("До міста дійшла звістка про дорогу й телеграф.", [
+            ch("Підтримати будівництво", 2, 3, 1, "Новини почали приходити швидше."),
+            ch("Будувати тільки дорогу", 1, 1, 1, "Торгівля пожвавилась, але інформація йде повільно."),
+            ch("Відмовитись через витрати", -1, -2, -1, "Місто залишилось осторонь нових зв’язків.")
+          ]),
+          st("Консервативні групи протестують.", [
+            ch("Провести зустріч і пояснити зміни", 2, 1, 3, "Частина людей погодилася, що реформи не обов’язково руйнують традицію."),
+            ch("Ігнорувати протест", -1, 0, -2, "Мовчання влади сприйняли як зневагу."),
+            ch("Придушити протест силою", -2, 1, -3, "Порядок повернувся, але страх залишився.")
+          ]),
+          st("Після війни прибули переселенці.", [
+            ch("Організувати житло, роботу і допомогу", 1, 2, 3, "Місто важко, але прийняло нових людей."),
+            ch("Допомогти тільки частині", 0, 1, 0, "Несправедливість породила образи."),
+            ch("Залишити їх напризволяще", -1, -1, -3, "Бідність і напруга зросли.")
+          ]),
+          st("Треба написати звіт у столицю.", [
+            ch("Чесно описати успіхи й проблеми", 2, 3, 2, "Звіт корисний, бо показує реальну картину."),
+            ch("Написати тільки про успіхи", 0, 1, -1, "Проблеми залишились без розв’язання."),
+            ch("Звинуватити місцевих", -1, 0, -2, "Місто відчуло несправедливість.")
+          ])
+        ],
+        conclusion: "Реформи працюють тоді, коли влада не просто видає накази, а пояснює їх людям і враховує місцеве життя."
+      },
+      {
+        title: "2. Вчителька",
+        role: "Ти відкриваєш можливості для жіночої освіти.",
+        steps: [
+          st("Учениці просять гурток читання.", [
+            ch("Створити гурток літератури й газет", 3, 0, 3, "Дівчата почали говорити про освіту і майбутнє."),
+            ch("Дозволити тільки релігійні тексти", 1, 0, 1, "Гурток відкрився, але йому бракує ширшого погляду."),
+            ch("Заборонити гурток", -1, 0, -2, "Інтерес до знань не зник, але став прихованим.")
+          ]),
+          st("Батьки сумніваються в користі освіти для дівчат.", [
+            ch("Пояснити користь освіти", 2, 1, 3, "Кілька родин змінили думку."),
+            ch("Не сперечатися", 0, 0, 0, "Конфлікту немає, але нових учениць не стало."),
+            ch("Закрити школу", -3, -1, -3, "Місто втратило важливий шанс.")
+          ]),
+          st("Журнал просить статтю про жіночу освіту.", [
+            ch("Написати статтю відкрито", 3, 0, 2, "Статтю обговорюють у місті."),
+            ch("Написати анонімно", 2, 0, 1, "Текст вийшов, але авторка залишилась у тіні."),
+            ch("Відмовитися", 0, 0, -1, "Голос школи не прозвучав.")
+          ]),
+          st("Потрібні нові підручники.", [
+            ch("Адаптувати сучасні матеріали", 3, 1, 2, "Уроки стали живішими."),
+            ch("Користуватися старими", 0, 0, 0, "Навчання продовжилось без розвитку."),
+            ch("Навчати без програми", -1, -1, -1, "Учениці плутаються.")
+          ]),
+          st("Одна учениця хоче стати вчителькою.", [
+            ch("Підтримати її", 3, 1, 3, "У класі з’явився приклад для інших."),
+            ch("Сказати, що це складно", -1, 0, -2, "Мрія учениці згасла."),
+            ch("Порадити чекати", 0, 0, 0, "Шанс залишився, але все зависло.")
+          ]),
+          st("У місті почалася епідемія.", [
+            ch("Навчати гігієни", 2, 2, 3, "Школа стала місцем корисних знань."),
+            ch("Закрити двері", -1, 0, -2, "Люди залишилися з чутками."),
+            ch("Поширювати неперевірені поради", -2, -1, -2, "Добрі наміри обернулися хаосом.")
+          ]),
+          st("Чиновник пропонує фінансування, але хоче контролювати тексти.", [
+            ch("Прийняти допомогу і відстояти програму", 2, 2, 2, "Вийшов складний, але корисний компроміс."),
+            ch("Повністю погодитися", -1, 2, -1, "Школа отримала гроші, але втратила свободу."),
+            ch("Відмовитися", 0, -1, 0, "Незалежність збережена, ресурсів мало.")
+          ]),
+          st("Випускниці хочуть провести вечір читання.", [
+            ch("Організувати вечір для громади", 3, 1, 3, "Люди побачили користь освіти."),
+            ch("Провести тільки в школі", 1, 0, 1, "Подія тепла, але місто майже не помітило її."),
+            ch("Скасувати", -1, 0, -2, "Учениці зрозуміли, що знання все ще треба ховати.")
+          ])
+        ],
+        conclusion: "Освіта змінює суспільство через довіру, книжки, розмови і підтримку молоді."
+      },
+      {
+        title: "3. Журналіст",
+        role: "Ти працюєш у газеті й вирішуєш, про що говорити суспільству.",
+        steps: [
+          st("Яку тему поставити на першу шпальту?", [
+            ch("Освіта, закон і права підданих", 2, 2, 3, "Номер читають у кав’ярнях і школах."),
+            ch("Лише придворні новини", 1, 0, 0, "Газета безпечна, але не дуже важлива."),
+            ch("Плітки", -1, 0, -1, "Продажі є, довіри менше.")
+          ]),
+          st("Цензура просить прибрати критичну статтю.", [
+            ch("Пом’якшити текст, але залишити проблему", 2, 1, 2, "Читачі зрозуміли натяк."),
+            ch("Повністю прибрати", -1, 0, -1, "Газета вижила, але втратила голос."),
+            ch("Надрукувати різко", 1, -2, 1, "Сміливо, але друкарня під загрозою.")
+          ]),
+          st("Театр поставив п’єсу про модерну родину.", [
+            ch("Написати рецензію", 3, 0, 2, "До театру пішло більше людей."),
+            ch("Проігнорувати", 0, 0, 0, "Подія пройшла повз газету."),
+            ch("Засудити без перегляду", -1, 0, -2, "Читачі відчули нечесність.")
+          ]),
+          st("Почалася війна.", [
+            ch("Писати про фронт і допомогу біженцям", 2, 2, 3, "Газета стала місцем солідарності."),
+            ch("Писати тільки пропаганду", 0, 2, -1, "Настрій піднявся, але проблеми сховані."),
+            ch("Мовчати", -1, -1, -1, "Читачі шукають правду в чутках.")
+          ]),
+          st("Молоді автори приносять статті про конституцію.", [
+            ch("Надрукувати дискусію", 3, 1, 3, "Газета стала майданчиком розмови."),
+            ch("Взяти тільки безпечні тексти", 1, 0, 0, "Номер спокійний, але не дуже важливий."),
+            ch("Відмовити всім", -1, 0, -1, "Молоді автори підуть в інші видання.")
+          ]),
+          st("До редакції прийшов лист від жінок-читачок.", [
+            ch("Відкрити рубрику", 3, 0, 3, "Газету почали читати нові кола суспільства."),
+            ch("Надрукувати один лист", 1, 0, 1, "Це жест, але не зміна."),
+            ch("Викинути листи", -2, 0, -2, "Частина суспільства знову лишилась без голосу.")
+          ]),
+          st("У місті паніка через чутки.", [
+            ch("Перевірити факти", 2, 2, 3, "Довіра до газети зросла."),
+            ch("Надрукувати чутки", -2, 0, -3, "Продажі зросли на день, довіра впала надовго."),
+            ch("Не писати нічого", -1, 0, -1, "Порожнечу заповнили вигадки.")
+          ]),
+          st("Ти готуєш останній номер року.", [
+            ch("Зробити підсумок реформ і війни", 3, 2, 2, "Номер став документом часу."),
+            ch("Опублікувати легкі історії", 1, 0, 1, "Читачам приємно, але головні питання осторонь."),
+            ch("Повторити старі статті", -1, 0, -1, "Газета виглядає втомленою.")
+          ])
+        ],
+        conclusion: "Преса була не просто джерелом новин, а силою, що формувала громадську думку."
+      },
+      {
+        title: "4. Ремісник",
+        role: "Ти зберігаєш традицію в умовах нових ринків.",
+        steps: [
+          st("Фабричні товари витісняють твої вироби.", [
+            ch("Покращити дизайн і якість", 3, 1, 2, "Покупці почали цінувати майстерність."),
+            ch("Нічого не змінювати", 0, 0, -1, "Старих клієнтів стає менше."),
+            ch("Закрити майстерню", -2, -1, -2, "Традиція перервалася.")
+          ]),
+          st("Учень хоче навчитися нових технік.", [
+            ch("Поєднати нове з традицією", 3, 0, 2, "У майстерні з’явилась енергія."),
+            ch("Дозволити тільки старі методи", 1, 0, 0, "Традиція збережена, розвиток повільний."),
+            ch("Вигнати учня", -1, 0, -2, "Майбутнє майстерні стало слабшим.")
+          ]),
+          st("Базар змінюється через торгівлю.", [
+            ch("Об’єднатися з купцями", 2, 1, 2, "Твої вироби поїхали в інші міста."),
+            ch("Працювати для старих клієнтів", 0, 0, 0, "Спокій є, можливості обмежені."),
+            ch("Піти з базару", -2, -1, -1, "Тебе швидко забули.")
+          ]),
+          st("Музей хоче купити твою роботу.", [
+            ch("Погодитися", 3, 1, 2, "Твоє ім’я залишилось у міській пам’яті."),
+            ch("Продати дуже дорого", 1, 0, 0, "Музей сумнівається."),
+            ch("Відмовитися", 0, 0, -1, "Роботу мало хто побачить.")
+          ]),
+          st("Замовник приносить європейський ескіз.", [
+            ch("Додати османські мотиви", 3, 1, 2, "Вийшов виріб, про який говорять."),
+            ch("Скопіювати без змін", 0, 1, 0, "Замовник задоволений, але стиль губиться."),
+            ch("Відмовитися", 0, -1, -1, "Принципи збережено, гроші втрачено.")
+          ]),
+          st("Ціни на матеріали зросли через війну.", [
+            ch("Робити менші, але якісні вироби", 2, 1, 1, "Клієнти розуміють складні часи."),
+            ch("Підняти ціни без пояснень", 0, 1, -2, "Люди обурені."),
+            ch("Робити підробки", -3, 0, -2, "Репутація впала.")
+          ]),
+          st("Син хоче вчитися в технічній школі.", [
+            ch("Підтримати його", 2, 1, 3, "Родина поєднала ремесло й освіту."),
+            ch("Дозволити, але перевантажити роботою", 0, 0, -1, "Він виснажується."),
+            ch("Заборонити", -1, 0, -2, "Конфлікт у родині посилився.")
+          ]),
+          st("Треба обрати майбутнє майстерні.", [
+            ch("Зробити майстерню школою ремесла", 3, 1, 3, "Традиція отримала шанс пережити зміни."),
+            ch("Працювати самому", 1, 0, 0, "Майстерність є, спадкоємців мало."),
+            ch("Продати інструменти", -2, -1, -2, "Майстерня зникла.")
+          ])
+        ],
+        conclusion: "Традиція виживає тоді, коли вміє пристосуватися і не втратити власне обличчя."
+      },
+      {
+        title: "5. Лікар",
+        role: "Ти працюєш у медичній школі й бачиш, як наука входить у повсякденне життя.",
+        steps: [
+          st("У місті епідемія.", [
+            ch("Пояснити гігієну через школу і газети", 2, 3, 3, "Люди почали уважніше ставитися до чистоти."),
+            ch("Лікувати тільки багатих", -1, 0, -2, "Хвороба поширюється далі."),
+            ch("Сховати інформацію", -2, -2, -3, "Паніка стала страшнішою.")
+          ]),
+          st("Потрібно навчати студентів анатомії.", [
+            ch("Використати сучасні методи", 3, 2, 1, "Студенти краще розуміють хвороби."),
+            ch("Залишити лише старі тексти", 0, 0, 0, "Наука стоїть на місці."),
+            ch("Скасувати заняття", -2, -1, -1, "Майбутні лікарі втратили практику.")
+          ]),
+          st("Війна створила багато поранених.", [
+            ch("Організувати польову допомогу", 2, 3, 2, "Багато людей вижили."),
+            ch("Чекати наказів", 0, 0, -1, "Час втрачено."),
+            ch("Відмовитися працювати", -3, -3, -3, "Це моральна поразка.")
+          ]),
+          st("Люди більше довіряють народній медицині.", [
+            ch("Пояснювати спокійно", 2, 1, 2, "Пацієнти почали слухати."),
+            ch("Висміяти традиції", 0, 0, -2, "Пацієнти образилися."),
+            ch("Відмовитися від науки", -2, -1, -1, "Лікування стало випадковим.")
+          ]),
+          st("Потрібно відкрити лікарню для бідних.", [
+            ch("Підтримати благодійну лікарню", 2, 2, 3, "Медицина стала допомогою, а не привілеєм."),
+            ch("Відкласти", 0, 0, -1, "Потреба залишилась."),
+            ch("Відкрити тільки платні палати", -1, 1, -2, "Лікарня працює не для всіх.")
+          ]),
+          st("Газета просить статтю про епідемію.", [
+            ch("Написати зрозумілі поради", 2, 1, 3, "Статтю передають сусідам."),
+            ch("Написати складною мовою", 1, 0, 0, "Колеги оцінили, люди не зрозуміли."),
+            ch("Відмовитися", -1, 0, -1, "Чутки перемогли пояснення.")
+          ]),
+          st("Студенти сперечаються про європейські методи.", [
+            ch("Порівняти методи з місцевим досвідом", 3, 1, 2, "Навчання стало розумним вибором."),
+            ch("Прийняти все без критики", 1, 1, 0, "Новизна є, розуміння менше."),
+            ch("Відкинути все нове", -2, -1, -1, "Школа відстає.")
+          ]),
+          st("Наприкінці року треба оцінити роботу.", [
+            ch("Створити постійні курси", 3, 2, 2, "Медицина отримала майбутнє."),
+            ch("Залишити все як є", 0, 0, 0, "Система працює, але не росте."),
+            ch("Закрити школу", -3, -2, -2, "Місто втратило центр знань.")
+          ])
+        ],
+        conclusion: "Модерна медицина була пов’язана з освітою, довірою, пресою, війною і відповідальністю."
+      },
+      {
+        title: "6. Офіцер",
+        role: "Ти навчаєшся у військовій школі й бачиш кризу імперії зсередини.",
+        steps: [
+          st("Що найважливіше для нової армії?", [
+            ch("Освіта, дисципліна і техніка", 2, 3, 1, "Армія стає школою модерності."),
+            ch("Тільки хоробрість", 0, 1, 0, "Хоробрість важлива, але знань мало."),
+            ch("Стара система", -1, -1, 0, "Поразки повторюються.")
+          ]),
+          st("Ти читаєш політичні газети.", [
+            ch("Обговорювати конституційні ідеї", 2, 1, 2, "У казармі з’явились розмови про майбутнє."),
+            ch("Читати потай", 1, 0, 0, "Ти думаєш, але не впливаєш."),
+            ch("Не цікавитися", -1, 0, -1, "Світ змінюється без тебе.")
+          ]),
+          st("Після поразки треба зробити висновки.", [
+            ch("Реформувати навчання і логістику", 2, 3, 1, "Поразка стала уроком."),
+            ch("Звинуватити солдатів", -1, -1, -2, "Це зручно, але неправда."),
+            ch("Нічого не змінювати", -2, -2, -1, "Наступна криза близько.")
+          ]),
+          st("Як працювати з цивільним населенням?", [
+            ch("Поважати людей і допомагати", 1, 2, 3, "Армію бачать як захист."),
+            ch("Ігнорувати потреби", -1, 0, -2, "Довіра падає."),
+            ch("Діяти лише силою", -2, 1, -3, "Страх є, поваги немає.")
+          ]),
+          st("У школі бракує карт і матеріалів.", [
+            ch("Добиватися нових матеріалів", 2, 2, 1, "Навчання стало практичнішим."),
+            ch("Копіювати старі карти", 0, 0, 0, "Краще ніж нічого, але помилки лишились."),
+            ch("Навчатися без карт", -1, -1, 0, "Офіцери непідготовлені.")
+          ]),
+          st("Товариші сперечаються про роль армії в політиці.", [
+            ch("Підтримати закон і порядок", 2, 2, 2, "Ти обираєш державу правил."),
+            ch("Підтримати військову диктатуру", -1, 1, -2, "Порядок швидкий, але небезпечний."),
+            ch("Не мати позиції", 0, 0, 0, "Мовчання теж вибір.")
+          ]),
+          st("На фронті бракує лікарів.", [
+            ch("Організувати співпрацю з медиками", 1, 3, 2, "Армія стала ефективнішою і людянішою."),
+            ch("Вимагати тільки зброї", 0, 1, -1, "Зброя є, поранені страждають."),
+            ch("Не займатися цим", -1, -1, -2, "Втрати зростають.")
+          ]),
+          st("Ти повертаєшся в місто після служби.", [
+            ch("Підтримати технічну освіту", 3, 2, 2, "Військовий досвід став поштовхом для цивільних змін."),
+            ch("Замкнутися у військовому колі", 0, 1, -1, "Армія віддаляється від суспільства."),
+            ch("Відмовитися від реформ", -2, -1, -1, "Криза не зникає.")
+          ])
+        ],
+        conclusion: "Військова модернізація впливала на освіту, політику, медицину та уявлення про державу."
+      },
+      {
+        title: "7. Купець",
+        role: "Ти торгуєш у портовому місті й бачиш контакти імперії з різними регіонами.",
+        steps: [
+          st("Є можливість торгувати з європейськими партнерами.", [
+            ch("Розширити торгівлю", 2, 2, 2, "Крамниця стала місцем зустрічі різних мов і товарів."),
+            ch("Працювати по-старому", 0, 0, 0, "Новий ринок проходить повз."),
+            ch("Продати справу", -1, -1, -1, "Ти уникнув ризику, але вийшов з гри.")
+          ]),
+          st("Нові товари змінюють смаки містян.", [
+            ch("Поєднати місцеве й нове", 2, 1, 2, "Вітрина стала цікавою для різних покупців."),
+            ch("Продавати лише імпорт", -1, 1, 0, "Гроші є, але майстри ображені."),
+            ch("Відмовитися від нового", -1, -1, -1, "Покупці йдуть до конкурентів.")
+          ]),
+          st("Газета просить рекламу.", [
+            ch("Дати рекламу", 2, 1, 1, "До крамниці приходять нові клієнти."),
+            ch("Не витрачати гроші", 0, 0, 0, "Ти зекономив, але лишився непомітним."),
+            ch("Поширювати чутки", -1, 0, -1, "Чутки повернулись проти тебе.")
+          ]),
+          st("До міста прибули біженці.", [
+            ch("Дати роботу й дешеві товари", 1, 1, 3, "Місто запам’ятало твою допомогу."),
+            ch("Підняти ціни", -1, 1, -3, "Прибуток зріс, але довіра впала."),
+            ch("Не звертати уваги", 0, 0, -1, "Проблема лишилась поруч.")
+          ]),
+          st("Ремісник просить продавати його вироби.", [
+            ch("Підтримати місцеву якість", 3, 1, 2, "Ремісник отримав нових покупців."),
+            ch("Вимагати низьку ціну", -1, 1, -2, "Співпраця стала напруженою."),
+            ch("Відмовити", -2, 1, -1, "Короткий прибуток переміг культуру.")
+          ]),
+          st("Порт закривають через небезпеку.", [
+            ch("Переорієнтуватися на внутрішню торгівлю", 1, 2, 1, "Ти знайшов нові маршрути."),
+            ch("Сховати товари", 0, 0, -1, "Крамниця завмерла."),
+            ch("Продавати контрабандою", -2, -2, -2, "Ризик може зруйнувати справу.")
+          ]),
+          st("Помічник знає французьку мову.", [
+            ch("Взяти його й навчити торгівлі", 2, 1, 2, "Мови стали новим капіталом."),
+            ch("Взяти, але не довіряти", 0, 0, 0, "Помічник працює без ініціативи."),
+            ch("Відмовити", -1, 0, -1, "Ти втратив міст між культурами.")
+          ]),
+          st("Треба вирішити майбутнє справи.", [
+            ch("Зробити крамницю центром новин і допомоги", 3, 2, 3, "Ти став важливою людиною міста."),
+            ch("Думати тільки про прибуток", 0, 1, -2, "Гроші є, довіра слабка."),
+            ch("Закрити справу", -2, -1, -2, "Місто втратило зв’язок зі світом.")
+          ])
+        ],
+        conclusion: "Торгівля з’єднувала культури, підтримувала пресу, ремесла, міста й людей у часи війни."
+      },
+      {
+        title: "8. Міський житель",
+        role: "Ти живеш у Стамбулі на початку XX століття й бачиш зміни з вулиці.",
+        steps: [
+          st("У кав’ярні обговорюють конституцію.", [
+            ch("Долучитися до дискусії", 2, 1, 2, "Політика стала ближчою до повсякденного життя."),
+            ch("Тільки слухати", 1, 0, 0, "Ти багато почув, але не вплинув."),
+            ch("Влаштувати сварку", -1, -1, -2, "Розмова перетворилась на шум.")
+          ]),
+          st("Відкрився новий театр.", [
+            ch("Піти на виставу", 3, 0, 1, "Вистава змусила думати про родину і традицію."),
+            ch("Піти й усе засудити", 0, 0, -1, "Ти побачив нове, але не захотів зрозуміти."),
+            ch("Ігнорувати", 0, 0, 0, "Місто живе далі без твоєї участі.")
+          ]),
+          st("Діти хочуть навчатися в сучасній школі.", [
+            ch("Підтримати навчання", 2, 1, 3, "У родині з’явились нові книжки."),
+            ch("Дозволити лише одному сину", 0, 0, -1, "Освіта стала привілеєм."),
+            ch("Заборонити всім", -2, 0, -2, "Діти запам’ятали цю заборону.")
+          ]),
+          st("Після війни місто наповнене біженцями.", [
+            ch("Допомагати через громаду", 1, 1, 3, "Ти побачив у чужих людях долю."),
+            ch("Уникати", 0, 0, -1, "Страх віддаляє людей."),
+            ch("Ставитися вороже", -1, -1, -3, "Місто стало холоднішим.")
+          ]),
+          st("Новини поширюються швидше.", [
+            ch("Читати газети й перевіряти факти", 2, 1, 2, "Світ став ближчим."),
+            ch("Вірити кожній чутці", -1, 0, -2, "Тебе легко налякати."),
+            ch("Не цікавитися", -1, 0, -1, "Зміни проходять повз.")
+          ]),
+          st("Сусідка хоче віддати доньку до школи.", [
+            ch("Підтримати її", 2, 0, 3, "Одна підтримка може змінити долю дитини."),
+            ch("Сказати, що це не твоя справа", 0, 0, 0, "Ти не завадив, але й не допоміг."),
+            ch("Відмовляти її", -2, 0, -2, "Стара звичка перемогла шанс.")
+          ]),
+          st("На базарі продають нові речі.", [
+            ch("Купити потрібне, але цінувати місцеве", 2, 1, 1, "Ти не відкинув нове і не зрадив старе."),
+            ch("Купувати все заради моди", -1, 1, 0, "Мода є, змісту менше."),
+            ch("Відкидати все нове", -1, -1, 0, "Ти втрачаєш можливості.")
+          ]),
+          st("Ти дивишся на місто після важкого року.", [
+            ch("Допомагати громаді й навчатися далі", 3, 1, 3, "Ти став частиною міської культури."),
+            ch("Жити тільки своїми справами", 0, 0, 0, "Ти вижив, але мало що змінив."),
+            ch("Зневіритися", -2, -1, -2, "Криза перемогла твою участь.")
+          ])
+        ],
+        conclusion: "Культура імперії творилася не лише правителями, а й щоденними виборами звичайних людей."
+      }
+    ];
+
+    let currentScenarioIndex = null;
+    let currentStep = 0;
+    let scores = { culture: 0, state: 0, society: 0 };
+    let feedbackMode = false;
+    let lastFeedback = "";
+
+    function toggleTheme() {
+      document.body.classList.toggle("light");
+    }
+
+    function renderPeriods() {
+      const root = document.getElementById("periods");
+      const search = document.getElementById("dateSearch").value.trim().toLowerCase();
+
+      const html = PERIODS.map(period => {
+        const filteredEvents = period.events.filter(event => {
+          const fullText = `${event[0]} ${event[1]} ${event[2]} ${period.title}`.toLowerCase();
+          return fullText.includes(search);
+        });
+
+        if (search && filteredEvents.length === 0) return "";
+
+        return `
+          <details class="period" ${search ? "open" : ""}>
+            <summary>${period.title}</summary>
+            <div class="period-body">
+              ${filteredEvents.map(event => `
+                <details class="event">
+                  <summary><span class="year">${event[0]}</span>${event[1]}</summary>
+                  <div class="event-content">
+                    <p>${event[2]}</p>
+                  </div>
+                </details>
+              `).join("")}
+            </div>
+          </details>
+        `;
+      }).join("");
+
+      root.innerHTML = html || `
+        <div class="card">
+          <h3>Нічого не знайдено</h3>
+          <p>Спробуй інший пошук: наприклад, “війна”, “школа”, “преса”, “1908”.</p>
+        </div>
+      `;
+    }
+
+    function resetDateSearch() {
+      document.getElementById("dateSearch").value = "";
+      renderPeriods();
+    }
+
+    function renderScenarioList() {
+      const root = document.getElementById("scenarioList");
+
+      root.innerHTML = SCENARIOS.map((scenario, index) => `
+        <button class="scenario-btn" onclick="selectScenario(${index})" id="scenarioBtn${index}">
+          ${scenario.title}<br>
+          <span style="color:var(--muted); font-weight:700;">${scenario.role}</span>
+        </button>
+      `).join("");
+    }
+
+    function selectScenario(index) {
+      currentScenarioIndex = index;
+      currentStep = 0;
+      scores = { culture: 0, state: 0, society: 0 };
+      feedbackMode = false;
+      lastFeedback = "";
+
+      document.querySelectorAll(".scenario-btn").forEach(btn => btn.classList.remove("active"));
+      document.getElementById("scenarioBtn" + index).classList.add("active");
+
+      renderGame();
+    }
+
+    function restartScenario() {
+      if (currentScenarioIndex === null) return;
+      currentStep = 0;
+      scores = { culture: 0, state: 0, society: 0 };
+      feedbackMode = false;
+      lastFeedback = "";
+      renderGame();
+    }
+
+    function updateScores() {
+      document.getElementById("cultureScore").textContent = scores.culture;
+      document.getElementById("stateScore").textContent = scores.state;
+      document.getElementById("societyScore").textContent = scores.society;
+    }
+
+    function updateProgress() {
+      const bar = document.getElementById("progressBar");
+
+      if (currentScenarioIndex === null) {
+        bar.style.width = "0%";
+        return;
+      }
+
+      const total = SCENARIOS[currentScenarioIndex].steps.length;
+      const percent = Math.min(100, Math.round((currentStep / total) * 100));
+      bar.style.width = percent + "%";
+    }
+
+    function renderGame() {
+      updateScores();
+      updateProgress();
+
+      const title = document.getElementById("gameTitle");
+      const text = document.getElementById("gameText");
+      const choices = document.getElementById("choices");
+
+      if (currentScenarioIndex === null) {
+        title.textContent = "Обери сценарій зліва";
+        text.textContent = "Тут з’явиться ситуація, питання та варіанти вибору.";
+        choices.innerHTML = "";
+        return;
+      }
+
+      const scenario = SCENARIOS[currentScenarioIndex];
+      const totalSteps = scenario.steps.length;
+
+      if (feedbackMode) {
+        title.textContent = `${scenario.title} — наслідок рішення`;
+        text.innerHTML = `
+          <b>Крок ${currentStep} з ${totalSteps}</b>
+          <div class="feedback">${lastFeedback}</div>
+        `;
+        choices.innerHTML = `<button class="choice" onclick="continueScenario()">Продовжити</button>`;
+        return;
+      }
+
+      if (currentStep >= totalSteps) {
+        renderEnding(scenario);
+        return;
+      }
+
+      const step = scenario.steps[currentStep];
+
+      title.textContent = scenario.title;
+      text.innerHTML = `
+        <b>${scenario.role}</b><br><br>
+        <b>Крок ${currentStep + 1} з ${totalSteps}</b><br>
+        ${step.q}
+      `;
+
+      choices.innerHTML = step.choices.map((choice, index) => `
+        <button class="choice" onclick="makeChoice(${index})">${choice.text}</button>
+      `).join("");
+    }
+
+    function makeChoice(choiceIndex) {
+      const scenario = SCENARIOS[currentScenarioIndex];
+      const step = scenario.steps[currentStep];
+      const choice = step.choices[choiceIndex];
+
+      scores.culture += choice.culture;
+      scores.state += choice.state;
+      scores.society += choice.society;
+
+      lastFeedback = choice.feedback;
+      currentStep++;
+      feedbackMode = true;
+      renderGame();
+    }
+
+    function continueScenario() {
+      feedbackMode = false;
+      renderGame();
+    }
+
+    function renderEnding(scenario) {
+      updateScores();
+      document.getElementById("progressBar").style.width = "100%";
+
+      const title = document.getElementById("gameTitle");
+      const text = document.getElementById("gameText");
+      const choices = document.getElementById("choices");
+
+      const total = scores.culture + scores.state + scores.society;
+
+      let level = "";
+      if (total >= 42) {
+        level = "Твій результат дуже сильний. Ти підтримав культуру, державу і суспільство одночасно.";
+      } else if (total >= 25) {
+        level = "Твій результат добрий. Більшість рішень була вдалою, хоча не всі проблеми вдалося розв’язати без втрат.";
+      } else {
+        level = "Твій результат слабкий. Рішення були занадто обережними, хаотичними або жорсткими.";
+      }
+
+      let strongest = "культуру";
+      if (scores.state >= scores.culture && scores.state >= scores.society) strongest = "державу";
+      if (scores.society >= scores.culture && scores.society >= scores.state) strongest = "суспільство";
+
+      title.textContent = scenario.title + " — фінал";
+
+      text.innerHTML = `
+        <b>Підсумок сценарію:</b><br><br>
+        ${scenario.conclusion}<br><br>
+        <b>Оцінка твоїх рішень:</b> ${level}<br><br>
+        Найбільше ти вплинув на <b>${strongest}</b>.<br><br>
+        <b>Фінальні бали:</b><br>
+        Культура: ${scores.culture}, Держава: ${scores.state}, Суспільство: ${scores.society}.
+      `;
+
+      choices.innerHTML = `
+        <button class="choice" onclick="restartScenario()">Пройти цей сценарій ще раз</button>
+      `;
+    }
+
+    document.getElementById("dateSearch").addEventListener("input", renderPeriods);
+
+    renderPeriods();
+    renderScenarioList();
+    updateScores();
+    updateProgress();
+  </script>
+</body>
+</html>
